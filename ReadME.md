@@ -13,7 +13,6 @@ Each task demonstrates Python programming concepts such as game development, dat
 - Limited number of wrong guesses allowed.
 - Concepts used: loops, conditionals, string manipulation, random module.
 
-📂 [View Project](./Task1-Hangman-Game)
 
 ---
 
@@ -23,7 +22,6 @@ Each task demonstrates Python programming concepts such as game development, dat
 - Fetches stock data and displays gains/losses.
 - Concepts used: dictionaries, loops, API/CSV handling, file operations.
 
-📂 [View Project](./Task2-Stock-Portfolio-Tracker)
 
 ---
 
@@ -32,11 +30,10 @@ Each task demonstrates Python programming concepts such as game development, dat
 - Creates destination folder automatically if it doesn’t exist.
 - Concepts used: `os`, `shutil`, file handling.
 
-📂 [View Project](./Task3-Task-Automation)
-
 ---
 
 ## 🚀 How to Run
 1. Clone this repository:
    ```bash
    git clone https://github.com/Omega2304/CodeAlpha-Internship-Tasks.git
+
